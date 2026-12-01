@@ -1,0 +1,6 @@
+{
+  "name": "CyShield — Hybrid Prompt Injection Detector",
+  "description": "Local-first prompt injection detection, heuristic analysis, Scrapingdog web intelligence, and LLM judge verification with Google Slides executive reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
